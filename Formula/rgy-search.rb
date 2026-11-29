@@ -8,7 +8,7 @@
 # inside keep the names they have everywhere else (searchctl, searchd), the
 # project itself is still rgy, and the repository is danalec/rgy.
 #
-# The 0.1.10.5 release carries both macOS archives, built and smoked on the
+# The 0.1.10.6 release carries both macOS archives, built and smoked on the
 # CI runners. The URLs below name those files; the digests are their
 # placeholders until the publish step rewrites them.
 # scripts/publish-release.sh rewrites them from the combined SHA256SUMS in
@@ -20,16 +20,16 @@ class RgySearch < Formula
   desc "Whole-filesystem name search and content search in one stack"
   homepage "https://github.com/danalec/rgy"
   license "Apache-2.0"
-  version "0.1.10.5"
+  version "0.1.10.6"
 
   on_arm do
-    url "https://github.com/danalec/rgy/releases/download/rgy-v0.1.10.5/rgy-v0.1.10.5-aarch64-apple-darwin.tar.gz"
-    sha256 "ff99892391fb0488079b61fdd82dbcd7037e374ab7f152b1acebfd1a86ae4115"
+    url "https://github.com/danalec/rgy/releases/download/rgy-v0.1.10.6/rgy-v0.1.10.6-aarch64-apple-darwin.tar.gz"
+    sha256 "1f36a98a87a488ed4c002f3ebc8bd33f703ff808a9a330ee8e78589552ea8f93"
   end
 
   on_intel do
-    url "https://github.com/danalec/rgy/releases/download/rgy-v0.1.10.5/rgy-v0.1.10.5-x86_64-apple-darwin.tar.gz"
-    sha256 "f4b4429c37424e13b8b00e4cc2d10e28802ade5d506d82c3f0a8b36de06c8ba5"
+    url "https://github.com/danalec/rgy/releases/download/rgy-v0.1.10.6/rgy-v0.1.10.6-x86_64-apple-darwin.tar.gz"
+    sha256 "877a2e6817130ecc966fbe9311e5d615884b73a34524c21859d12fa1347e3f17"
   end
 
   def install
