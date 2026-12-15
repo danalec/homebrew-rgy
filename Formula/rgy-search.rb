@@ -24,12 +24,12 @@ class RgySearch < Formula
 
   on_arm do
     url "https://github.com/danalec/rgy/releases/download/rgy-v0.4.0/rgy-v0.4.0-aarch64-apple-darwin.tar.gz"
-    sha256 "9cfda86206b0873067a18e9ef035523cd377169538e709637a20d58d5c705176"
+    sha256 "2b0cc13fd73c4d268ff4be760ac499b46ce457d94bd0a48bbadb3e8f75e6d1bc"
   end
 
   on_intel do
     url "https://github.com/danalec/rgy/releases/download/rgy-v0.4.0/rgy-v0.4.0-x86_64-apple-darwin.tar.gz"
-    sha256 "8a92a68f6dcc75c0f1825ea98a75d092cbc92f4ef1883d9c4489cf20773dbb95"
+    sha256 "b764d36c6a9be21bc6647c29fc10bd8ebf0c0a3221a524374de645b0e0dd8b31"
   end
 
   def install
