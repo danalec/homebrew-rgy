@@ -20,23 +20,23 @@ class RgySearch < Formula
   desc "Whole-filesystem name search and content search in one stack"
   homepage "https://github.com/danalec/rgy"
   license "Apache-2.0"
-  version "0.3.0"
+  version "0.4.0"
 
   on_arm do
-    url "https://github.com/danalec/rgy/releases/download/rgy-v0.3.0/rgy-v0.3.0-aarch64-apple-darwin.tar.gz"
-    sha256 "8c0d7d06093d5332320e38ee5f6431bdd7a4f087200cb61e48ad9d467df3debb"
+    url "https://github.com/danalec/rgy/releases/download/rgy-v0.4.0/rgy-v0.4.0-aarch64-apple-darwin.tar.gz"
+    sha256 "9cfda86206b0873067a18e9ef035523cd377169538e709637a20d58d5c705176"
   end
 
   on_intel do
-    url "https://github.com/danalec/rgy/releases/download/rgy-v0.3.0/rgy-v0.3.0-x86_64-apple-darwin.tar.gz"
-    sha256 "434e6ee6e9cc0b0846ec79fa4678d5f3265743a8d08aafdc7f32f071c6a83c9f"
+    url "https://github.com/danalec/rgy/releases/download/rgy-v0.4.0/rgy-v0.4.0-x86_64-apple-darwin.tar.gz"
+    sha256 "8a92a68f6dcc75c0f1825ea98a75d092cbc92f4ef1883d9c4489cf20773dbb95"
   end
 
   def install
     bin.install "searchctl", "searchd", "rgy-autostart", "rgxy"
     # The command the project is named after: another name for the one
     # searchctl, and a link rather than a copy.
-    bin.install_symlink "rgy" => "searchctl"
+    bin.install_symlink "searchctl" => "rgy"
   end
 
   test do
