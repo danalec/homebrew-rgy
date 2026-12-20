@@ -20,16 +20,16 @@ class RgySearch < Formula
   desc "Whole-filesystem name search and content search in one stack"
   homepage "https://github.com/danalec/rgy"
   license "Apache-2.0"
-  version "0.4.1"
+  version "0.6.0"
 
   on_arm do
-    url "https://github.com/danalec/rgy/releases/download/rgy-v0.4.1/rgy-v0.4.1-aarch64-apple-darwin.tar.gz"
-    sha256 "2a6744c6b9fdb3eef05d4db26e467d3b71ed130bc3e77bba7b945e021623e407"
+    url "https://github.com/danalec/rgy/releases/download/rgy-v0.6.0/rgy-v0.6.0-aarch64-apple-darwin.tar.gz"
+    sha256 "3e87232471466b058b36a5e1eff5688798091dc42ebf0dc737ffb2716d030ce5"
   end
 
   on_intel do
-    url "https://github.com/danalec/rgy/releases/download/rgy-v0.4.1/rgy-v0.4.1-x86_64-apple-darwin.tar.gz"
-    sha256 "d4b13da264fa29fa60b111afc55c57148f9dbfa13364273abb563d78febd1bfd"
+    url "https://github.com/danalec/rgy/releases/download/rgy-v0.6.0/rgy-v0.6.0-x86_64-apple-darwin.tar.gz"
+    sha256 "45d2f1b4e6cdda657490662a49bef5f3bd8d0b272da698ff97a1acc7d219b17b"
   end
 
   def install
