@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: Apache-2.0
+# SPDX-License-Identifier: AGPL-3.0-only
 #
 # The Homebrew formula for rgy.
 #
@@ -19,17 +19,17 @@
 class RgySearch < Formula
   desc "Whole-filesystem name search and content search in one stack"
   homepage "https://github.com/danalec/rgy"
-  license "Apache-2.0"
-  version "0.6.0"
+  license "AGPL-3.0-only"
+  version "0.9.0"
 
   on_arm do
-    url "https://github.com/danalec/rgy/releases/download/rgy-v0.6.0/rgy-v0.6.0-aarch64-apple-darwin.tar.gz"
-    sha256 "3e87232471466b058b36a5e1eff5688798091dc42ebf0dc737ffb2716d030ce5"
+    url "https://github.com/danalec/rgy/releases/download/rgy-v0.9.0/rgy-v0.9.0-aarch64-apple-darwin.tar.gz"
+    sha256 "455db59fe2435a82b538ed0a18d72527ec42e2aa0f2613c6a2529c71d8a8a8f2"
   end
 
   on_intel do
-    url "https://github.com/danalec/rgy/releases/download/rgy-v0.6.0/rgy-v0.6.0-x86_64-apple-darwin.tar.gz"
-    sha256 "45d2f1b4e6cdda657490662a49bef5f3bd8d0b272da698ff97a1acc7d219b17b"
+    url "https://github.com/danalec/rgy/releases/download/rgy-v0.9.0/rgy-v0.9.0-x86_64-apple-darwin.tar.gz"
+    sha256 "d03bccc38d01ef8b6061f9a7aeac968fb45fc852e1718e90a29471194ae11ed5"
   end
 
   def install
